@@ -217,7 +217,7 @@ namespace XBIOM
             tabPageTspSom.Location = new Point(4, 24);
             tabPageTspSom.Name = "tabPageTspSom";
             tabPageTspSom.Size = new Size(1136, 540);
-            tabPageTspSom.TabIndex = 3;
+            tabPageTspSom.TabIndex = 0;
             tabPageTspSom.Text = "Problém obchodního cestujícího [SOM]";
             tabPageTspSom.UseVisualStyleBackColor = true;
             // 
@@ -229,7 +229,7 @@ namespace XBIOM
             lblTspSomVisualizationSpeed.Margin = new Padding(4, 0, 4, 0);
             lblTspSomVisualizationSpeed.Name = "lblTspSomVisualizationSpeed";
             lblTspSomVisualizationSpeed.Size = new Size(55, 15);
-            lblTspSomVisualizationSpeed.TabIndex = 38;
+            lblTspSomVisualizationSpeed.TabIndex = 2;
             lblTspSomVisualizationSpeed.Text = "Rychlost:";
             // 
             // trkTspSomVisualizationSpeed
@@ -239,7 +239,7 @@ namespace XBIOM
             trkTspSomVisualizationSpeed.Maximum = 4;
             trkTspSomVisualizationSpeed.Name = "trkTspSomVisualizationSpeed";
             trkTspSomVisualizationSpeed.Size = new Size(204, 45);
-            trkTspSomVisualizationSpeed.TabIndex = 37;
+            trkTspSomVisualizationSpeed.TabIndex = 3;
             trkTspSomVisualizationSpeed.Value = 2;
             // 
             // chkTspSomShowVisualization
@@ -253,7 +253,7 @@ namespace XBIOM
             chkTspSomShowVisualization.Name = "chkTspSomShowVisualization";
             chkTspSomShowVisualization.RightToLeft = RightToLeft.Yes;
             chkTspSomShowVisualization.Size = new Size(134, 19);
-            chkTspSomShowVisualization.TabIndex = 36;
+            chkTspSomShowVisualization.TabIndex = 4;
             chkTspSomShowVisualization.Text = "Průběžná vizualizace";
             chkTspSomShowVisualization.UseVisualStyleBackColor = true;
             chkTspSomShowVisualization.Click += chkTspSomShowVisualization_Click;
@@ -264,7 +264,7 @@ namespace XBIOM
             formsPlotTspSomError.Location = new Point(12, 403);
             formsPlotTspSomError.Name = "formsPlotTspSomError";
             formsPlotTspSomError.Size = new Size(498, 132);
-            formsPlotTspSomError.TabIndex = 35;
+            formsPlotTspSomError.TabIndex = 10;
             // 
             // btnTspSomStop
             // 
@@ -272,7 +272,7 @@ namespace XBIOM
             btnTspSomStop.Location = new Point(421, 326);
             btnTspSomStop.Name = "btnTspSomStop";
             btnTspSomStop.Size = new Size(88, 28);
-            btnTspSomStop.TabIndex = 24;
+            btnTspSomStop.TabIndex = 8;
             btnTspSomStop.Text = "Přerušit";
             btnTspSomStop.UseVisualStyleBackColor = true;
             btnTspSomStop.Click += btnTspSomStop_Click;
@@ -283,7 +283,7 @@ namespace XBIOM
             btnTspSomRun.Margin = new Padding(3, 2, 3, 2);
             btnTspSomRun.Name = "btnTspSomRun";
             btnTspSomRun.Size = new Size(88, 28);
-            btnTspSomRun.TabIndex = 10;
+            btnTspSomRun.TabIndex = 7;
             btnTspSomRun.Text = "Spustit!";
             btnTspSomRun.UseVisualStyleBackColor = true;
             btnTspSomRun.Click += btnTspSomRun_Click;
@@ -295,7 +295,7 @@ namespace XBIOM
             lblTspSomElapsedTimeTitle.Margin = new Padding(4, 0, 4, 0);
             lblTspSomElapsedTimeTitle.Name = "lblTspSomElapsedTimeTitle";
             lblTspSomElapsedTimeTitle.Size = new Size(77, 15);
-            lblTspSomElapsedTimeTitle.TabIndex = 34;
+            lblTspSomElapsedTimeTitle.TabIndex = 5;
             lblTspSomElapsedTimeTitle.Text = "Uplynulý čas:";
             // 
             // pbTspSomTraining
@@ -306,7 +306,7 @@ namespace XBIOM
             pbTspSomTraining.Name = "pbTspSomTraining";
             pbTspSomTraining.Size = new Size(495, 26);
             pbTspSomTraining.Style = ProgressBarStyle.Continuous;
-            pbTspSomTraining.TabIndex = 32;
+            pbTspSomTraining.TabIndex = 9;
             // 
             // lblTspSomElapsedTime
             // 
@@ -316,7 +316,7 @@ namespace XBIOM
             lblTspSomElapsedTime.Margin = new Padding(4, 0, 4, 0);
             lblTspSomElapsedTime.Name = "lblTspSomElapsedTime";
             lblTspSomElapsedTime.Size = new Size(46, 15);
-            lblTspSomElapsedTime.TabIndex = 33;
+            lblTspSomElapsedTime.TabIndex = 6;
             lblTspSomElapsedTime.Text = "0,000 s";
             // 
             // gbTspSomParameters
@@ -333,7 +333,7 @@ namespace XBIOM
             gbTspSomParameters.Name = "gbTspSomParameters";
             gbTspSomParameters.Padding = new Padding(4);
             gbTspSomParameters.Size = new Size(496, 113);
-            gbTspSomParameters.TabIndex = 30;
+            gbTspSomParameters.TabIndex = 1;
             gbTspSomParameters.TabStop = false;
             gbTspSomParameters.Text = " Parametry programu";
             // 
@@ -346,7 +346,7 @@ namespace XBIOM
             nuTspSomTrainingCycles.Minimum = new decimal(new int[] { 100, 0, 0, 0 });
             nuTspSomTrainingCycles.Name = "nuTspSomTrainingCycles";
             nuTspSomTrainingCycles.Size = new Size(67, 23);
-            nuTspSomTrainingCycles.TabIndex = 14;
+            nuTspSomTrainingCycles.TabIndex = 3;
             nuTspSomTrainingCycles.Value = new decimal(new int[] { 10000, 0, 0, 0 });
             // 
             // btnTspSomRandomizeMap
@@ -355,7 +355,7 @@ namespace XBIOM
             btnTspSomRandomizeMap.Margin = new Padding(4, 3, 4, 3);
             btnTspSomRandomizeMap.Name = "btnTspSomRandomizeMap";
             btnTspSomRandomizeMap.Size = new Size(194, 26);
-            btnTspSomRandomizeMap.TabIndex = 7;
+            btnTspSomRandomizeMap.TabIndex = 4;
             btnTspSomRandomizeMap.Text = "Vygenerovat mapu";
             btnTspSomRandomizeMap.UseVisualStyleBackColor = true;
             btnTspSomRandomizeMap.Click += btnTspSomRandomizeMap_Click;
@@ -367,7 +367,7 @@ namespace XBIOM
             lblTspSomInitialLearningRate.Margin = new Padding(4, 0, 4, 0);
             lblTspSomInitialLearningRate.Name = "lblTspSomInitialLearningRate";
             lblTspSomInitialLearningRate.Size = new Size(105, 15);
-            lblTspSomInitialLearningRate.TabIndex = 28;
+            lblTspSomInitialLearningRate.TabIndex = 5;
             lblTspSomInitialLearningRate.Text = "Max. learning rate:";
             lblTspSomInitialLearningRate.TextAlign = ContentAlignment.MiddleRight;
             // 
@@ -381,7 +381,7 @@ namespace XBIOM
             nuTspSomInitialLearningRate.Minimum = new decimal(new int[] { 1, 0, 0, 196608 });
             nuTspSomInitialLearningRate.Name = "nuTspSomInitialLearningRate";
             nuTspSomInitialLearningRate.Size = new Size(67, 23);
-            nuTspSomInitialLearningRate.TabIndex = 27;
+            nuTspSomInitialLearningRate.TabIndex = 6;
             nuTspSomInitialLearningRate.Value = new decimal(new int[] { 3, 0, 0, 65536 });
             // 
             // nuTspSomCitiesCount
@@ -392,7 +392,7 @@ namespace XBIOM
             nuTspSomCitiesCount.Minimum = new decimal(new int[] { 20, 0, 0, 0 });
             nuTspSomCitiesCount.Name = "nuTspSomCitiesCount";
             nuTspSomCitiesCount.Size = new Size(67, 23);
-            nuTspSomCitiesCount.TabIndex = 8;
+            nuTspSomCitiesCount.TabIndex = 1;
             nuTspSomCitiesCount.Value = new decimal(new int[] { 50, 0, 0, 0 });
             // 
             // lblTspSomTrainingCycles
@@ -403,7 +403,7 @@ namespace XBIOM
             lblTspSomTrainingCycles.Margin = new Padding(4, 0, 4, 0);
             lblTspSomTrainingCycles.Name = "lblTspSomTrainingCycles";
             lblTspSomTrainingCycles.Size = new Size(101, 30);
-            lblTspSomTrainingCycles.TabIndex = 5;
+            lblTspSomTrainingCycles.TabIndex = 2;
             lblTspSomTrainingCycles.Text = "Trénovacích cyklů\r\n(epoch):";
             // 
             // lblTspSomCitiesCount
@@ -414,7 +414,7 @@ namespace XBIOM
             lblTspSomCitiesCount.Margin = new Padding(4, 0, 4, 0);
             lblTspSomCitiesCount.Name = "lblTspSomCitiesCount";
             lblTspSomCitiesCount.Size = new Size(108, 15);
-            lblTspSomCitiesCount.TabIndex = 5;
+            lblTspSomCitiesCount.TabIndex = 0;
             lblTspSomCitiesCount.Text = "Počet (bodů) měst:";
             // 
             // panelTspSomDescription
@@ -425,7 +425,7 @@ namespace XBIOM
             panelTspSomDescription.Margin = new Padding(4);
             panelTspSomDescription.Name = "panelTspSomDescription";
             panelTspSomDescription.Size = new Size(496, 128);
-            panelTspSomDescription.TabIndex = 29;
+            panelTspSomDescription.TabIndex = 0;
             // 
             // lblTspSomDescription
             // 
@@ -475,7 +475,7 @@ namespace XBIOM
             tabPageSymReg.Name = "tabPageSymReg";
             tabPageSymReg.Padding = new Padding(4);
             tabPageSymReg.Size = new Size(1136, 540);
-            tabPageSymReg.TabIndex = 2;
+            tabPageSymReg.TabIndex = 1;
             tabPageSymReg.Text = "Hledání předpisu funkce [SR/GA]";
             tabPageSymReg.UseVisualStyleBackColor = true;
             // 
@@ -486,7 +486,7 @@ namespace XBIOM
             lblSymRegElapsedTimeTitle.Margin = new Padding(4, 0, 4, 0);
             lblSymRegElapsedTimeTitle.Name = "lblSymRegElapsedTimeTitle";
             lblSymRegElapsedTimeTitle.Size = new Size(77, 15);
-            lblSymRegElapsedTimeTitle.TabIndex = 22;
+            lblSymRegElapsedTimeTitle.TabIndex = 8;
             lblSymRegElapsedTimeTitle.Text = "Uplynulý čas:";
             // 
             // lblSymRegElapsedTime
@@ -497,7 +497,7 @@ namespace XBIOM
             lblSymRegElapsedTime.Margin = new Padding(4, 0, 4, 0);
             lblSymRegElapsedTime.Name = "lblSymRegElapsedTime";
             lblSymRegElapsedTime.Size = new Size(46, 15);
-            lblSymRegElapsedTime.TabIndex = 21;
+            lblSymRegElapsedTime.TabIndex = 9;
             lblSymRegElapsedTime.Text = "0,000 s";
             // 
             // btnSymRegInterrupt
@@ -505,7 +505,7 @@ namespace XBIOM
             btnSymRegInterrupt.Location = new Point(1032, 507);
             btnSymRegInterrupt.Name = "btnSymRegInterrupt";
             btnSymRegInterrupt.Size = new Size(88, 28);
-            btnSymRegInterrupt.TabIndex = 20;
+            btnSymRegInterrupt.TabIndex = 3;
             btnSymRegInterrupt.Text = "Přerušit";
             btnSymRegInterrupt.UseVisualStyleBackColor = true;
             btnSymRegInterrupt.Click += btnSymRegInterrupt_Click;
@@ -517,7 +517,7 @@ namespace XBIOM
             pbSymRegProgress.Name = "pbSymRegProgress";
             pbSymRegProgress.Size = new Size(372, 26);
             pbSymRegProgress.Style = ProgressBarStyle.Continuous;
-            pbSymRegProgress.TabIndex = 19;
+            pbSymRegProgress.TabIndex = 7;
             // 
             // dgvSymRegResults
             // 
@@ -535,7 +535,7 @@ namespace XBIOM
             dgvSymRegResults.ScrollBars = ScrollBars.Vertical;
             dgvSymRegResults.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvSymRegResults.Size = new Size(392, 167);
-            dgvSymRegResults.TabIndex = 18;
+            dgvSymRegResults.TabIndex = 5;
             dgvSymRegResults.CellFormatting += dgvSymRegResults_CellFormatting;
             dgvSymRegResults.CellMouseDoubleClick += dgvSymRegResults_CellMouseDoubleClick;
             // 
@@ -593,7 +593,7 @@ namespace XBIOM
             gbSymRegParameters.Name = "gbSymRegParameters";
             gbSymRegParameters.Padding = new Padding(4);
             gbSymRegParameters.Size = new Size(392, 202);
-            gbSymRegParameters.TabIndex = 17;
+            gbSymRegParameters.TabIndex = 1;
             gbSymRegParameters.TabStop = false;
             gbSymRegParameters.Text = " Parametry programu";
             // 
@@ -604,7 +604,7 @@ namespace XBIOM
             lblSymRegPopulationSize.Margin = new Padding(4, 0, 4, 0);
             lblSymRegPopulationSize.Name = "lblSymRegPopulationSize";
             lblSymRegPopulationSize.Size = new Size(102, 15);
-            lblSymRegPopulationSize.TabIndex = 18;
+            lblSymRegPopulationSize.TabIndex = 0;
             lblSymRegPopulationSize.Text = "Velikost populace:";
             lblSymRegPopulationSize.TextAlign = ContentAlignment.MiddleLeft;
             // 
@@ -617,7 +617,7 @@ namespace XBIOM
             nuSymRegPopulationSize.Minimum = new decimal(new int[] { 20, 0, 0, 0 });
             nuSymRegPopulationSize.Name = "nuSymRegPopulationSize";
             nuSymRegPopulationSize.Size = new Size(67, 23);
-            nuSymRegPopulationSize.TabIndex = 17;
+            nuSymRegPopulationSize.TabIndex = 1;
             nuSymRegPopulationSize.Value = new decimal(new int[] { 100, 0, 0, 0 });
             // 
             // lblSymRegCrossoverProbability
@@ -626,7 +626,7 @@ namespace XBIOM
             lblSymRegCrossoverProbability.Margin = new Padding(4, 0, 4, 0);
             lblSymRegCrossoverProbability.Name = "lblSymRegCrossoverProbability";
             lblSymRegCrossoverProbability.Size = new Size(116, 32);
-            lblSymRegCrossoverProbability.TabIndex = 16;
+            lblSymRegCrossoverProbability.TabIndex = 4;
             lblSymRegCrossoverProbability.Text = "Pravděp. křížení:";
             lblSymRegCrossoverProbability.TextAlign = ContentAlignment.MiddleLeft;
             // 
@@ -639,7 +639,7 @@ namespace XBIOM
             nuSymRegCrossoverProbability.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             nuSymRegCrossoverProbability.Name = "nuSymRegCrossoverProbability";
             nuSymRegCrossoverProbability.Size = new Size(67, 23);
-            nuSymRegCrossoverProbability.TabIndex = 15;
+            nuSymRegCrossoverProbability.TabIndex = 5;
             nuSymRegCrossoverProbability.Value = new decimal(new int[] { 8, 0, 0, 65536 });
             // 
             // lblSymRegMutationProbability
@@ -648,7 +648,7 @@ namespace XBIOM
             lblSymRegMutationProbability.Margin = new Padding(4, 0, 4, 0);
             lblSymRegMutationProbability.Name = "lblSymRegMutationProbability";
             lblSymRegMutationProbability.Size = new Size(76, 32);
-            lblSymRegMutationProbability.TabIndex = 14;
+            lblSymRegMutationProbability.TabIndex = 2;
             lblSymRegMutationProbability.Text = "Pravděp.\r\nmutace:";
             lblSymRegMutationProbability.TextAlign = ContentAlignment.MiddleLeft;
             // 
@@ -662,7 +662,7 @@ namespace XBIOM
             nuSymRegMutationProbability.Minimum = new decimal(new int[] { 1, 0, 0, 196608 });
             nuSymRegMutationProbability.Name = "nuSymRegMutationProbability";
             nuSymRegMutationProbability.Size = new Size(67, 23);
-            nuSymRegMutationProbability.TabIndex = 13;
+            nuSymRegMutationProbability.TabIndex = 3;
             nuSymRegMutationProbability.Value = new decimal(new int[] { 5, 0, 0, 131072 });
             // 
             // nuSymRegPointsCount
@@ -692,7 +692,7 @@ namespace XBIOM
             nuSymRegOutputPrecision.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             nuSymRegOutputPrecision.Name = "nuSymRegOutputPrecision";
             nuSymRegOutputPrecision.Size = new Size(67, 23);
-            nuSymRegOutputPrecision.TabIndex = 10;
+            nuSymRegOutputPrecision.TabIndex = 14;
             nuSymRegOutputPrecision.Value = new decimal(new int[] { 2, 0, 0, 0 });
             // 
             // lblSymRegOutputPrecision
@@ -700,7 +700,7 @@ namespace XBIOM
             lblSymRegOutputPrecision.Location = new Point(222, 132);
             lblSymRegOutputPrecision.Name = "lblSymRegOutputPrecision";
             lblSymRegOutputPrecision.Size = new Size(84, 32);
-            lblSymRegOutputPrecision.TabIndex = 9;
+            lblSymRegOutputPrecision.TabIndex = 13;
             lblSymRegOutputPrecision.Text = "Počet des.\r\nmíst výstupu:";
             lblSymRegOutputPrecision.TextAlign = ContentAlignment.MiddleLeft;
             // 
@@ -712,7 +712,7 @@ namespace XBIOM
             nuSymRegMinFitness.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             nuSymRegMinFitness.Name = "nuSymRegMinFitness";
             nuSymRegMinFitness.Size = new Size(67, 23);
-            nuSymRegMinFitness.TabIndex = 8;
+            nuSymRegMinFitness.TabIndex = 16;
             nuSymRegMinFitness.Value = new decimal(new int[] { 1, 0, 0, 0 });
             // 
             // cbSymRegAllowEndOnFitness
@@ -720,7 +720,7 @@ namespace XBIOM
             cbSymRegAllowEndOnFitness.Location = new Point(13, 170);
             cbSymRegAllowEndOnFitness.Name = "cbSymRegAllowEndOnFitness";
             cbSymRegAllowEndOnFitness.Size = new Size(287, 24);
-            cbSymRegAllowEndOnFitness.TabIndex = 7;
+            cbSymRegAllowEndOnFitness.TabIndex = 15;
             cbSymRegAllowEndOnFitness.Text = "povolit ukončení při chybě menší než:";
             cbSymRegAllowEndOnFitness.UseVisualStyleBackColor = true;
             cbSymRegAllowEndOnFitness.CheckedChanged += cbSymRegAllowEndOnFitness_CheckedChanged;
@@ -732,7 +732,7 @@ namespace XBIOM
             lblSymRegGenerationsSuffix.Margin = new Padding(4, 0, 4, 0);
             lblSymRegGenerationsSuffix.Name = "lblSymRegGenerationsSuffix";
             lblSymRegGenerationsSuffix.Size = new Size(65, 15);
-            lblSymRegGenerationsSuffix.TabIndex = 6;
+            lblSymRegGenerationsSuffix.TabIndex = 10;
             lblSymRegGenerationsSuffix.Text = "generacích";
             // 
             // nuSymRegGenerationCount
@@ -744,7 +744,7 @@ namespace XBIOM
             nuSymRegGenerationCount.Minimum = new decimal(new int[] { 100, 0, 0, 0 });
             nuSymRegGenerationCount.Name = "nuSymRegGenerationCount";
             nuSymRegGenerationCount.Size = new Size(67, 23);
-            nuSymRegGenerationCount.TabIndex = 1;
+            nuSymRegGenerationCount.TabIndex = 9;
             nuSymRegGenerationCount.Value = new decimal(new int[] { 10000, 0, 0, 0 });
             // 
             // lblSymRegGenerationCount
@@ -754,7 +754,7 @@ namespace XBIOM
             lblSymRegGenerationCount.Margin = new Padding(4, 0, 4, 0);
             lblSymRegGenerationCount.Name = "lblSymRegGenerationCount";
             lblSymRegGenerationCount.Size = new Size(88, 15);
-            lblSymRegGenerationCount.TabIndex = 0;
+            lblSymRegGenerationCount.TabIndex = 8;
             lblSymRegGenerationCount.Text = "Počet generací:";
             // 
             // nuSymRegChromosomeLength
@@ -764,7 +764,7 @@ namespace XBIOM
             nuSymRegChromosomeLength.Minimum = new decimal(new int[] { 6, 0, 0, 0 });
             nuSymRegChromosomeLength.Name = "nuSymRegChromosomeLength";
             nuSymRegChromosomeLength.Size = new Size(67, 23);
-            nuSymRegChromosomeLength.TabIndex = 1;
+            nuSymRegChromosomeLength.TabIndex = 7;
             nuSymRegChromosomeLength.Value = new decimal(new int[] { 10, 0, 0, 0 });
             // 
             // lblSymRegChromosomeLength
@@ -773,7 +773,7 @@ namespace XBIOM
             lblSymRegChromosomeLength.Margin = new Padding(4, 0, 4, 0);
             lblSymRegChromosomeLength.Name = "lblSymRegChromosomeLength";
             lblSymRegChromosomeLength.Size = new Size(83, 32);
-            lblSymRegChromosomeLength.TabIndex = 0;
+            lblSymRegChromosomeLength.TabIndex = 6;
             lblSymRegChromosomeLength.Text = "Velikost\r\nchromozomu:";
             // 
             // btnSymRegRun
@@ -782,7 +782,7 @@ namespace XBIOM
             btnSymRegRun.Margin = new Padding(3, 2, 3, 2);
             btnSymRegRun.Name = "btnSymRegRun";
             btnSymRegRun.Size = new Size(88, 28);
-            btnSymRegRun.TabIndex = 10;
+            btnSymRegRun.TabIndex = 2;
             btnSymRegRun.Text = "Spustit!";
             btnSymRegRun.UseVisualStyleBackColor = true;
             btnSymRegRun.Click += btnSymRegRun_Click;
@@ -794,7 +794,7 @@ namespace XBIOM
             formsPlotSymReg.Margin = new Padding(3, 2, 3, 2);
             formsPlotSymReg.Name = "formsPlotSymReg";
             formsPlotSymReg.Size = new Size(705, 448);
-            formsPlotSymReg.TabIndex = 15;
+            formsPlotSymReg.TabIndex = 4;
             formsPlotSymReg.MouseDown += formsPlotSymReg_MouseDown;
             formsPlotSymReg.MouseMove += formsPlotSymReg_MouseMove;
             formsPlotSymReg.MouseUp += formsPlotSymReg_MouseUp;
@@ -808,7 +808,7 @@ namespace XBIOM
             tbSymRegResult.ReadOnly = true;
             tbSymRegResult.ScrollBars = ScrollBars.Vertical;
             tbSymRegResult.Size = new Size(725, 63);
-            tbSymRegResult.TabIndex = 14;
+            tbSymRegResult.TabIndex = 6;
             // 
             // panelSymRegDescription
             // 
@@ -818,7 +818,7 @@ namespace XBIOM
             panelSymRegDescription.Margin = new Padding(4);
             panelSymRegDescription.Name = "panelSymRegDescription";
             panelSymRegDescription.Size = new Size(392, 62);
-            panelSymRegDescription.TabIndex = 9;
+            panelSymRegDescription.TabIndex = 0;
             // 
             // lblSymRegDescription
             // 
@@ -850,7 +850,7 @@ namespace XBIOM
             tabPageTspGa.Name = "tabPageTspGa";
             tabPageTspGa.Padding = new Padding(4);
             tabPageTspGa.Size = new Size(1136, 540);
-            tabPageTspGa.TabIndex = 0;
+            tabPageTspGa.TabIndex = 2;
             tabPageTspGa.Text = "Problém obchodního cestujícího [GA]";
             tabPageTspGa.UseVisualStyleBackColor = true;
             // 
@@ -862,7 +862,7 @@ namespace XBIOM
             panelTspGaDescription.Margin = new Padding(4);
             panelTspGaDescription.Name = "panelTspGaDescription";
             panelTspGaDescription.Size = new Size(496, 128);
-            panelTspGaDescription.TabIndex = 18;
+            panelTspGaDescription.TabIndex = 0;
             // 
             // lblTspGaDescription
             // 
@@ -872,7 +872,7 @@ namespace XBIOM
             lblTspGaDescription.Name = "lblTspGaDescription";
             lblTspGaDescription.Padding = new Padding(8, 6, 8, 6);
             lblTspGaDescription.Size = new Size(492, 124);
-            lblTspGaDescription.TabIndex = 18;
+            lblTspGaDescription.TabIndex = 0;
             lblTspGaDescription.Text = resources.GetString("lblTspGaDescription.Text");
             lblTspGaDescription.TextAlign = ContentAlignment.MiddleLeft;
             // 
@@ -883,7 +883,7 @@ namespace XBIOM
             lblTspGaElapsedTimeTitle.Margin = new Padding(4, 0, 4, 0);
             lblTspGaElapsedTimeTitle.Name = "lblTspGaElapsedTimeTitle";
             lblTspGaElapsedTimeTitle.Size = new Size(77, 15);
-            lblTspGaElapsedTimeTitle.TabIndex = 16;
+            lblTspGaElapsedTimeTitle.TabIndex = 7;
             lblTspGaElapsedTimeTitle.Text = "Uplynulý čas:";
             // 
             // tbTspGaResult
@@ -894,7 +894,7 @@ namespace XBIOM
             tbTspGaResult.Name = "tbTspGaResult";
             tbTspGaResult.ReadOnly = true;
             tbTspGaResult.Size = new Size(1106, 96);
-            tbTspGaResult.TabIndex = 13;
+            tbTspGaResult.TabIndex = 6;
             // 
             // pbTspGaProgress
             // 
@@ -903,7 +903,7 @@ namespace XBIOM
             pbTspGaProgress.Name = "pbTspGaProgress";
             pbTspGaProgress.Size = new Size(496, 26);
             pbTspGaProgress.Style = ProgressBarStyle.Continuous;
-            pbTspGaProgress.TabIndex = 12;
+            pbTspGaProgress.TabIndex = 5;
             // 
             // dgvTspGaResults
             // 
@@ -920,7 +920,7 @@ namespace XBIOM
             dgvTspGaResults.RowHeadersWidth = 25;
             dgvTspGaResults.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvTspGaResults.Size = new Size(589, 403);
-            dgvTspGaResults.TabIndex = 11;
+            dgvTspGaResults.TabIndex = 4;
             // 
             // colTspGaGeneration
             // 
@@ -960,7 +960,7 @@ namespace XBIOM
             lblTspGaElapsedTime.Margin = new Padding(4, 0, 4, 0);
             lblTspGaElapsedTime.Name = "lblTspGaElapsedTime";
             lblTspGaElapsedTime.Size = new Size(46, 15);
-            lblTspGaElapsedTime.TabIndex = 14;
+            lblTspGaElapsedTime.TabIndex = 8;
             lblTspGaElapsedTime.Text = "0,000 s";
             // 
             // gbTspGaParameters
@@ -982,7 +982,7 @@ namespace XBIOM
             gbTspGaParameters.Name = "gbTspGaParameters";
             gbTspGaParameters.Padding = new Padding(4);
             gbTspGaParameters.Size = new Size(496, 182);
-            gbTspGaParameters.TabIndex = 9;
+            gbTspGaParameters.TabIndex = 1;
             gbTspGaParameters.TabStop = false;
             gbTspGaParameters.Text = " Parametry programu";
             // 
@@ -995,7 +995,7 @@ namespace XBIOM
             cbTspGaUseElites.Name = "cbTspGaUseElites";
             cbTspGaUseElites.RightToLeft = RightToLeft.Yes;
             cbTspGaUseElites.Size = new Size(127, 21);
-            cbTspGaUseElites.TabIndex = 7;
+            cbTspGaUseElites.TabIndex = 11;
             cbTspGaUseElites.Text = "Elitismus (Elite)";
             cbTspGaUseElites.TextAlign = ContentAlignment.TopLeft;
             cbTspGaUseElites.UseVisualStyleBackColor = true;
@@ -1008,7 +1008,7 @@ namespace XBIOM
             lblTspGaGenerationsSuffix.Margin = new Padding(4, 0, 4, 0);
             lblTspGaGenerationsSuffix.Name = "lblTspGaGenerationsSuffix";
             lblTspGaGenerationsSuffix.Size = new Size(65, 15);
-            lblTspGaGenerationsSuffix.TabIndex = 6;
+            lblTspGaGenerationsSuffix.TabIndex = 10;
             lblTspGaGenerationsSuffix.Text = "generacích";
             // 
             // lblTspGaElitismPercent
@@ -1018,7 +1018,7 @@ namespace XBIOM
             lblTspGaElitismPercent.Margin = new Padding(4, 0, 4, 0);
             lblTspGaElitismPercent.Name = "lblTspGaElitismPercent";
             lblTspGaElitismPercent.Size = new Size(77, 15);
-            lblTspGaElitismPercent.TabIndex = 5;
+            lblTspGaElitismPercent.TabIndex = 6;
             lblTspGaElitismPercent.Text = "Procento elit:";
             // 
             // lblTspGaMutationProbability
@@ -1028,7 +1028,7 @@ namespace XBIOM
             lblTspGaMutationProbability.Margin = new Padding(4, 0, 4, 0);
             lblTspGaMutationProbability.Name = "lblTspGaMutationProbability";
             lblTspGaMutationProbability.Size = new Size(101, 30);
-            lblTspGaMutationProbability.TabIndex = 4;
+            lblTspGaMutationProbability.TabIndex = 2;
             lblTspGaMutationProbability.Text = "Pravděpodobnost\r\nmutace:";
             // 
             // nuTspGaMutationProbability
@@ -1054,7 +1054,7 @@ namespace XBIOM
             nuTspGaCrossoverProbability.Minimum = new decimal(new int[] { 5, 0, 0, 65536 });
             nuTspGaCrossoverProbability.Name = "nuTspGaCrossoverProbability";
             nuTspGaCrossoverProbability.Size = new Size(67, 23);
-            nuTspGaCrossoverProbability.TabIndex = 3;
+            nuTspGaCrossoverProbability.TabIndex = 5;
             nuTspGaCrossoverProbability.Value = new decimal(new int[] { 8, 0, 0, 65536 });
             // 
             // lblTspGaCrossoverProbability
@@ -1063,7 +1063,7 @@ namespace XBIOM
             lblTspGaCrossoverProbability.Margin = new Padding(4, 0, 4, 0);
             lblTspGaCrossoverProbability.Name = "lblTspGaCrossoverProbability";
             lblTspGaCrossoverProbability.Size = new Size(111, 37);
-            lblTspGaCrossoverProbability.TabIndex = 2;
+            lblTspGaCrossoverProbability.TabIndex = 4;
             lblTspGaCrossoverProbability.Text = "Pravděpodobnost křížení:";
             // 
             // nuTspGaElitismPercent
@@ -1074,7 +1074,7 @@ namespace XBIOM
             nuTspGaElitismPercent.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             nuTspGaElitismPercent.Name = "nuTspGaElitismPercent";
             nuTspGaElitismPercent.Size = new Size(67, 23);
-            nuTspGaElitismPercent.TabIndex = 1;
+            nuTspGaElitismPercent.TabIndex = 7;
             nuTspGaElitismPercent.Value = new decimal(new int[] { 10, 0, 0, 0 });
             // 
             // nuTspGaGenerationCount
@@ -1085,7 +1085,7 @@ namespace XBIOM
             nuTspGaGenerationCount.Minimum = new decimal(new int[] { 2, 0, 0, 0 });
             nuTspGaGenerationCount.Name = "nuTspGaGenerationCount";
             nuTspGaGenerationCount.Size = new Size(67, 23);
-            nuTspGaGenerationCount.TabIndex = 1;
+            nuTspGaGenerationCount.TabIndex = 9;
             nuTspGaGenerationCount.Value = new decimal(new int[] { 50, 0, 0, 0 });
             // 
             // lblTspGaGenerationCount
@@ -1095,7 +1095,7 @@ namespace XBIOM
             lblTspGaGenerationCount.Margin = new Padding(4, 0, 4, 0);
             lblTspGaGenerationCount.Name = "lblTspGaGenerationCount";
             lblTspGaGenerationCount.Size = new Size(68, 15);
-            lblTspGaGenerationCount.TabIndex = 0;
+            lblTspGaGenerationCount.TabIndex = 8;
             lblTspGaGenerationCount.Text = "Ukončit po:";
             // 
             // nuTspGaPopulationSize
@@ -1125,7 +1125,7 @@ namespace XBIOM
             btnTspGaRun.Margin = new Padding(4);
             btnTspGaRun.Name = "btnTspGaRun";
             btnTspGaRun.Size = new Size(88, 28);
-            btnTspGaRun.TabIndex = 10;
+            btnTspGaRun.TabIndex = 2;
             btnTspGaRun.Text = "Spustit!";
             btnTspGaRun.UseVisualStyleBackColor = true;
             btnTspGaRun.Click += btnTspGaRun_Click;
@@ -1137,7 +1137,7 @@ namespace XBIOM
             btnTspGaInterrupt.Margin = new Padding(4);
             btnTspGaInterrupt.Name = "btnTspGaInterrupt";
             btnTspGaInterrupt.Size = new Size(88, 28);
-            btnTspGaInterrupt.TabIndex = 20;
+            btnTspGaInterrupt.TabIndex = 3;
             btnTspGaInterrupt.Text = "Přerušit";
             btnTspGaInterrupt.UseVisualStyleBackColor = true;
             btnTspGaInterrupt.Click += btnTspGaInterrupt_Click;
@@ -1159,7 +1159,7 @@ namespace XBIOM
             tabPageDiophantine.Name = "tabPageDiophantine";
             tabPageDiophantine.Padding = new Padding(4);
             tabPageDiophantine.Size = new Size(1136, 540);
-            tabPageDiophantine.TabIndex = 1;
+            tabPageDiophantine.TabIndex = 3;
             tabPageDiophantine.Text = "Řešení diofantické rovnice [GA]";
             tabPageDiophantine.UseVisualStyleBackColor = true;
             // 
@@ -1171,7 +1171,7 @@ namespace XBIOM
             panelDiophantineDescription.Margin = new Padding(4);
             panelDiophantineDescription.Name = "panelDiophantineDescription";
             panelDiophantineDescription.Size = new Size(496, 82);
-            panelDiophantineDescription.TabIndex = 19;
+            panelDiophantineDescription.TabIndex = 0;
             // 
             // lblDiophantineDescription
             // 
@@ -1182,7 +1182,7 @@ namespace XBIOM
             lblDiophantineDescription.Name = "lblDiophantineDescription";
             lblDiophantineDescription.Padding = new Padding(8, 6, 8, 6);
             lblDiophantineDescription.Size = new Size(492, 78);
-            lblDiophantineDescription.TabIndex = 17;
+            lblDiophantineDescription.TabIndex = 0;
             lblDiophantineDescription.Text = resources.GetString("lblDiophantineDescription.Text");
             lblDiophantineDescription.TextAlign = ContentAlignment.MiddleLeft;
             // 
@@ -1193,7 +1193,7 @@ namespace XBIOM
             lblDiophantineElapsedTimeTitle.Margin = new Padding(4, 0, 4, 0);
             lblDiophantineElapsedTimeTitle.Name = "lblDiophantineElapsedTimeTitle";
             lblDiophantineElapsedTimeTitle.Size = new Size(77, 15);
-            lblDiophantineElapsedTimeTitle.TabIndex = 15;
+            lblDiophantineElapsedTimeTitle.TabIndex = 7;
             lblDiophantineElapsedTimeTitle.Text = "Uplynulý čas:";
             // 
             // tbDiophantineResult
@@ -1205,7 +1205,7 @@ namespace XBIOM
             tbDiophantineResult.ReadOnly = true;
             tbDiophantineResult.ScrollBars = ScrollBars.Vertical;
             tbDiophantineResult.Size = new Size(1106, 96);
-            tbDiophantineResult.TabIndex = 13;
+            tbDiophantineResult.TabIndex = 6;
             // 
             // pbDiophantineProgress
             // 
@@ -1214,7 +1214,7 @@ namespace XBIOM
             pbDiophantineProgress.Name = "pbDiophantineProgress";
             pbDiophantineProgress.Size = new Size(496, 26);
             pbDiophantineProgress.Style = ProgressBarStyle.Continuous;
-            pbDiophantineProgress.TabIndex = 12;
+            pbDiophantineProgress.TabIndex = 5;
             // 
             // dgvDiophantineResults
             // 
@@ -1231,7 +1231,7 @@ namespace XBIOM
             dgvDiophantineResults.RowHeadersWidth = 25;
             dgvDiophantineResults.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dgvDiophantineResults.Size = new Size(589, 403);
-            dgvDiophantineResults.TabIndex = 11;
+            dgvDiophantineResults.TabIndex = 4;
             // 
             // colDiophantineGeneration
             // 
@@ -1311,7 +1311,7 @@ namespace XBIOM
             lblDiophantineElapsedTime.Margin = new Padding(4, 0, 4, 0);
             lblDiophantineElapsedTime.Name = "lblDiophantineElapsedTime";
             lblDiophantineElapsedTime.Size = new Size(46, 15);
-            lblDiophantineElapsedTime.TabIndex = 14;
+            lblDiophantineElapsedTime.TabIndex = 8;
             lblDiophantineElapsedTime.Text = "0,000 s";
             // 
             // gbDiophantineParameters
@@ -1334,7 +1334,7 @@ namespace XBIOM
             gbDiophantineParameters.Name = "gbDiophantineParameters";
             gbDiophantineParameters.Padding = new Padding(4);
             gbDiophantineParameters.Size = new Size(496, 196);
-            gbDiophantineParameters.TabIndex = 9;
+            gbDiophantineParameters.TabIndex = 1;
             gbDiophantineParameters.TabStop = false;
             gbDiophantineParameters.Text = " Parametry programu";
             // 
@@ -1347,7 +1347,7 @@ namespace XBIOM
             cbDiophantineEndOnPerfectFitness.Margin = new Padding(4);
             cbDiophantineEndOnPerfectFitness.Name = "cbDiophantineEndOnPerfectFitness";
             cbDiophantineEndOnPerfectFitness.Size = new Size(188, 19);
-            cbDiophantineEndOnPerfectFitness.TabIndex = 8;
+            cbDiophantineEndOnPerfectFitness.TabIndex = 12;
             cbDiophantineEndOnPerfectFitness.Text = "povolit ukočení i při fitness = 1";
             cbDiophantineEndOnPerfectFitness.UseVisualStyleBackColor = true;
             // 
@@ -1358,7 +1358,7 @@ namespace XBIOM
             cbDiophantineUseElites.Name = "cbDiophantineUseElites";
             cbDiophantineUseElites.RightToLeft = RightToLeft.Yes;
             cbDiophantineUseElites.Size = new Size(120, 21);
-            cbDiophantineUseElites.TabIndex = 7;
+            cbDiophantineUseElites.TabIndex = 11;
             cbDiophantineUseElites.Text = "Elitismus (Elite)";
             cbDiophantineUseElites.TextAlign = ContentAlignment.TopLeft;
             cbDiophantineUseElites.UseVisualStyleBackColor = true;
@@ -1371,7 +1371,7 @@ namespace XBIOM
             lblDiophantineGenerationsSuffix.Margin = new Padding(4, 0, 4, 0);
             lblDiophantineGenerationsSuffix.Name = "lblDiophantineGenerationsSuffix";
             lblDiophantineGenerationsSuffix.Size = new Size(65, 15);
-            lblDiophantineGenerationsSuffix.TabIndex = 6;
+            lblDiophantineGenerationsSuffix.TabIndex = 10;
             lblDiophantineGenerationsSuffix.Text = "generacích";
             // 
             // lblDiophantineElitismPercent
@@ -1381,7 +1381,7 @@ namespace XBIOM
             lblDiophantineElitismPercent.Margin = new Padding(4, 0, 4, 0);
             lblDiophantineElitismPercent.Name = "lblDiophantineElitismPercent";
             lblDiophantineElitismPercent.Size = new Size(77, 15);
-            lblDiophantineElitismPercent.TabIndex = 5;
+            lblDiophantineElitismPercent.TabIndex = 6;
             lblDiophantineElitismPercent.Text = "Procento elit:";
             // 
             // lblDiophantineMutationProbability
@@ -1390,7 +1390,7 @@ namespace XBIOM
             lblDiophantineMutationProbability.Margin = new Padding(4, 0, 4, 0);
             lblDiophantineMutationProbability.Name = "lblDiophantineMutationProbability";
             lblDiophantineMutationProbability.Size = new Size(115, 44);
-            lblDiophantineMutationProbability.TabIndex = 4;
+            lblDiophantineMutationProbability.TabIndex = 2;
             lblDiophantineMutationProbability.Text = "Pravděpodobnost mutace:";
             // 
             // nuDiophantineMutationProbability
@@ -1416,7 +1416,7 @@ namespace XBIOM
             nuDiophantineCrossoverProbability.Minimum = new decimal(new int[] { 5, 0, 0, 65536 });
             nuDiophantineCrossoverProbability.Name = "nuDiophantineCrossoverProbability";
             nuDiophantineCrossoverProbability.Size = new Size(67, 23);
-            nuDiophantineCrossoverProbability.TabIndex = 3;
+            nuDiophantineCrossoverProbability.TabIndex = 5;
             nuDiophantineCrossoverProbability.Value = new decimal(new int[] { 8, 0, 0, 65536 });
             // 
             // lblDiophantineCrossoverProbability
@@ -1425,7 +1425,7 @@ namespace XBIOM
             lblDiophantineCrossoverProbability.Margin = new Padding(4, 0, 4, 0);
             lblDiophantineCrossoverProbability.Name = "lblDiophantineCrossoverProbability";
             lblDiophantineCrossoverProbability.Size = new Size(111, 37);
-            lblDiophantineCrossoverProbability.TabIndex = 2;
+            lblDiophantineCrossoverProbability.TabIndex = 4;
             lblDiophantineCrossoverProbability.Text = "Pravděpodobnost křížení:";
             // 
             // nuDiophantineElitismPercent
@@ -1436,7 +1436,7 @@ namespace XBIOM
             nuDiophantineElitismPercent.Maximum = new decimal(new int[] { 20, 0, 0, 0 });
             nuDiophantineElitismPercent.Name = "nuDiophantineElitismPercent";
             nuDiophantineElitismPercent.Size = new Size(67, 23);
-            nuDiophantineElitismPercent.TabIndex = 1;
+            nuDiophantineElitismPercent.TabIndex = 7;
             // 
             // nuDiophantineGenerationCount
             // 
@@ -1446,7 +1446,7 @@ namespace XBIOM
             nuDiophantineGenerationCount.Minimum = new decimal(new int[] { 2, 0, 0, 0 });
             nuDiophantineGenerationCount.Name = "nuDiophantineGenerationCount";
             nuDiophantineGenerationCount.Size = new Size(67, 23);
-            nuDiophantineGenerationCount.TabIndex = 1;
+            nuDiophantineGenerationCount.TabIndex = 9;
             nuDiophantineGenerationCount.Value = new decimal(new int[] { 50, 0, 0, 0 });
             // 
             // lblDiophantineGenerationCount
@@ -1456,7 +1456,7 @@ namespace XBIOM
             lblDiophantineGenerationCount.Margin = new Padding(4, 0, 4, 0);
             lblDiophantineGenerationCount.Name = "lblDiophantineGenerationCount";
             lblDiophantineGenerationCount.Size = new Size(68, 15);
-            lblDiophantineGenerationCount.TabIndex = 0;
+            lblDiophantineGenerationCount.TabIndex = 8;
             lblDiophantineGenerationCount.Text = "Ukončit po:";
             // 
             // nuDiophantinePopulationSize
@@ -1486,7 +1486,7 @@ namespace XBIOM
             btnDiophantineRun.Margin = new Padding(4);
             btnDiophantineRun.Name = "btnDiophantineRun";
             btnDiophantineRun.Size = new Size(88, 28);
-            btnDiophantineRun.TabIndex = 10;
+            btnDiophantineRun.TabIndex = 2;
             btnDiophantineRun.Text = "Spustit!";
             btnDiophantineRun.UseVisualStyleBackColor = true;
             btnDiophantineRun.Click += btnDiophantineRun_Click;
@@ -1498,7 +1498,7 @@ namespace XBIOM
             btnDiophantineInterrupt.Margin = new Padding(4);
             btnDiophantineInterrupt.Name = "btnDiophantineInterrupt";
             btnDiophantineInterrupt.Size = new Size(88, 28);
-            btnDiophantineInterrupt.TabIndex = 20;
+            btnDiophantineInterrupt.TabIndex = 3;
             btnDiophantineInterrupt.Text = "Přerušit";
             btnDiophantineInterrupt.UseVisualStyleBackColor = true;
             btnDiophantineInterrupt.Click += btnDiophantineInterrupt_Click;
