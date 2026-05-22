@@ -225,7 +225,7 @@ namespace XBIOM
             // 
             lblTspSomVisualizationSpeed.AutoSize = true;
             lblTspSomVisualizationSpeed.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 238);
-            lblTspSomVisualizationSpeed.Location = new Point(14, 286);
+            lblTspSomVisualizationSpeed.Location = new Point(14, 288);
             lblTspSomVisualizationSpeed.Margin = new Padding(4, 0, 4, 0);
             lblTspSomVisualizationSpeed.Name = "lblTspSomVisualizationSpeed";
             lblTspSomVisualizationSpeed.Size = new Size(55, 15);
@@ -248,7 +248,7 @@ namespace XBIOM
             chkTspSomShowVisualization.Checked = true;
             chkTspSomShowVisualization.CheckState = CheckState.Checked;
             chkTspSomShowVisualization.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 238);
-            chkTspSomShowVisualization.Location = new Point(366, 284);
+            chkTspSomShowVisualization.Location = new Point(366, 288);
             chkTspSomShowVisualization.Margin = new Padding(4, 3, 4, 3);
             chkTspSomShowVisualization.Name = "chkTspSomShowVisualization";
             chkTspSomShowVisualization.RightToLeft = RightToLeft.Yes;
@@ -328,7 +328,7 @@ namespace XBIOM
             gbTspSomParameters.Controls.Add(nuTspSomCitiesCount);
             gbTspSomParameters.Controls.Add(lblTspSomTrainingCycles);
             gbTspSomParameters.Controls.Add(lblTspSomCitiesCount);
-            gbTspSomParameters.Location = new Point(14, 154);
+            gbTspSomParameters.Location = new Point(14, 160);
             gbTspSomParameters.Margin = new Padding(4);
             gbTspSomParameters.Name = "gbTspSomParameters";
             gbTspSomParameters.Padding = new Padding(4);
@@ -340,7 +340,7 @@ namespace XBIOM
             // nuTspSomTrainingCycles
             // 
             nuTspSomTrainingCycles.Increment = new decimal(new int[] { 1000, 0, 0, 0 });
-            nuTspSomTrainingCycles.Location = new Point(384, 37);
+            nuTspSomTrainingCycles.Location = new Point(384, 35);
             nuTspSomTrainingCycles.Margin = new Padding(4);
             nuTspSomTrainingCycles.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             nuTspSomTrainingCycles.Minimum = new decimal(new int[] { 100, 0, 0, 0 });
@@ -351,7 +351,7 @@ namespace XBIOM
             // 
             // btnTspSomRandomizeMap
             // 
-            btnTspSomRandomizeMap.Location = new Point(26, 73);
+            btnTspSomRandomizeMap.Location = new Point(26, 71);
             btnTspSomRandomizeMap.Margin = new Padding(4, 3, 4, 3);
             btnTspSomRandomizeMap.Name = "btnTspSomRandomizeMap";
             btnTspSomRandomizeMap.Size = new Size(194, 26);
@@ -363,7 +363,7 @@ namespace XBIOM
             // lblTspSomInitialLearningRate
             // 
             lblTspSomInitialLearningRate.AutoSize = true;
-            lblTspSomInitialLearningRate.Location = new Point(262, 79);
+            lblTspSomInitialLearningRate.Location = new Point(262, 77);
             lblTspSomInitialLearningRate.Margin = new Padding(4, 0, 4, 0);
             lblTspSomInitialLearningRate.Name = "lblTspSomInitialLearningRate";
             lblTspSomInitialLearningRate.Size = new Size(105, 15);
@@ -375,7 +375,7 @@ namespace XBIOM
             // 
             nuTspSomInitialLearningRate.DecimalPlaces = 3;
             nuTspSomInitialLearningRate.Increment = new decimal(new int[] { 1, 0, 0, 131072 });
-            nuTspSomInitialLearningRate.Location = new Point(384, 76);
+            nuTspSomInitialLearningRate.Location = new Point(384, 74);
             nuTspSomInitialLearningRate.Margin = new Padding(4);
             nuTspSomInitialLearningRate.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             nuTspSomInitialLearningRate.Minimum = new decimal(new int[] { 1, 0, 0, 196608 });
@@ -386,7 +386,7 @@ namespace XBIOM
             // 
             // nuTspSomCitiesCount
             // 
-            nuTspSomCitiesCount.Location = new Point(144, 34);
+            nuTspSomCitiesCount.Location = new Point(144, 32);
             nuTspSomCitiesCount.Margin = new Padding(4);
             nuTspSomCitiesCount.Maximum = new decimal(new int[] { 500, 0, 0, 0 });
             nuTspSomCitiesCount.Minimum = new decimal(new int[] { 20, 0, 0, 0 });
@@ -399,7 +399,7 @@ namespace XBIOM
             // 
             lblTspSomTrainingCycles.AutoSize = true;
             lblTspSomTrainingCycles.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 238);
-            lblTspSomTrainingCycles.Location = new Point(262, 34);
+            lblTspSomTrainingCycles.Location = new Point(262, 32);
             lblTspSomTrainingCycles.Margin = new Padding(4, 0, 4, 0);
             lblTspSomTrainingCycles.Name = "lblTspSomTrainingCycles";
             lblTspSomTrainingCycles.Size = new Size(101, 30);
@@ -410,7 +410,7 @@ namespace XBIOM
             // 
             lblTspSomCitiesCount.AutoSize = true;
             lblTspSomCitiesCount.Font = new Font("Segoe UI", 9F, FontStyle.Regular, GraphicsUnit.Point, 238);
-            lblTspSomCitiesCount.Location = new Point(17, 37);
+            lblTspSomCitiesCount.Location = new Point(17, 35);
             lblTspSomCitiesCount.Margin = new Padding(4, 0, 4, 0);
             lblTspSomCitiesCount.Name = "lblTspSomCitiesCount";
             lblTspSomCitiesCount.Size = new Size(108, 15);
@@ -424,7 +424,7 @@ namespace XBIOM
             panelTspSomDescription.Location = new Point(14, 17);
             panelTspSomDescription.Margin = new Padding(4);
             panelTspSomDescription.Name = "panelTspSomDescription";
-            panelTspSomDescription.Size = new Size(496, 128);
+            panelTspSomDescription.Size = new Size(496, 132);
             panelTspSomDescription.TabIndex = 0;
             // 
             // lblTspSomDescription
@@ -433,8 +433,8 @@ namespace XBIOM
             lblTspSomDescription.Location = new Point(0, 0);
             lblTspSomDescription.Margin = new Padding(0);
             lblTspSomDescription.Name = "lblTspSomDescription";
-            lblTspSomDescription.Padding = new Padding(8, 6, 8, 6);
-            lblTspSomDescription.Size = new Size(492, 124);
+            lblTspSomDescription.Padding = new Padding(4);
+            lblTspSomDescription.Size = new Size(492, 128);
             lblTspSomDescription.TabIndex = 18;
             lblTspSomDescription.Text = resources.GetString("lblTspSomDescription.Text");
             lblTspSomDescription.TextAlign = ContentAlignment.MiddleLeft;
@@ -592,7 +592,7 @@ namespace XBIOM
             gbSymRegParameters.Margin = new Padding(4);
             gbSymRegParameters.Name = "gbSymRegParameters";
             gbSymRegParameters.Padding = new Padding(4);
-            gbSymRegParameters.Size = new Size(392, 202);
+            gbSymRegParameters.Size = new Size(392, 203);
             gbSymRegParameters.TabIndex = 1;
             gbSymRegParameters.TabStop = false;
             gbSymRegParameters.Text = " Parametry programu";
@@ -622,7 +622,7 @@ namespace XBIOM
             // 
             // lblSymRegCrossoverProbability
             // 
-            lblSymRegCrossoverProbability.Location = new Point(13, 59);
+            lblSymRegCrossoverProbability.Location = new Point(13, 57);
             lblSymRegCrossoverProbability.Margin = new Padding(4, 0, 4, 0);
             lblSymRegCrossoverProbability.Name = "lblSymRegCrossoverProbability";
             lblSymRegCrossoverProbability.Size = new Size(116, 32);
@@ -634,7 +634,7 @@ namespace XBIOM
             // 
             nuSymRegCrossoverProbability.DecimalPlaces = 2;
             nuSymRegCrossoverProbability.Increment = new decimal(new int[] { 5, 0, 0, 131072 });
-            nuSymRegCrossoverProbability.Location = new Point(137, 65);
+            nuSymRegCrossoverProbability.Location = new Point(137, 63);
             nuSymRegCrossoverProbability.Margin = new Padding(4);
             nuSymRegCrossoverProbability.Maximum = new decimal(new int[] { 1, 0, 0, 0 });
             nuSymRegCrossoverProbability.Name = "nuSymRegCrossoverProbability";
@@ -707,7 +707,7 @@ namespace XBIOM
             // nuSymRegMinFitness
             // 
             nuSymRegMinFitness.Enabled = false;
-            nuSymRegMinFitness.Location = new Point(312, 170);
+            nuSymRegMinFitness.Location = new Point(312, 171);
             nuSymRegMinFitness.Maximum = new decimal(new int[] { 20, 0, 0, 0 });
             nuSymRegMinFitness.Minimum = new decimal(new int[] { 1, 0, 0, 0 });
             nuSymRegMinFitness.Name = "nuSymRegMinFitness";
@@ -717,7 +717,7 @@ namespace XBIOM
             // 
             // cbSymRegAllowEndOnFitness
             // 
-            cbSymRegAllowEndOnFitness.Location = new Point(13, 170);
+            cbSymRegAllowEndOnFitness.Location = new Point(13, 171);
             cbSymRegAllowEndOnFitness.Name = "cbSymRegAllowEndOnFitness";
             cbSymRegAllowEndOnFitness.Size = new Size(287, 24);
             cbSymRegAllowEndOnFitness.TabIndex = 15;
@@ -728,7 +728,7 @@ namespace XBIOM
             // lblSymRegGenerationsSuffix
             // 
             lblSymRegGenerationsSuffix.AutoSize = true;
-            lblSymRegGenerationsSuffix.Location = new Point(222, 107);
+            lblSymRegGenerationsSuffix.Location = new Point(222, 105);
             lblSymRegGenerationsSuffix.Margin = new Padding(4, 0, 4, 0);
             lblSymRegGenerationsSuffix.Name = "lblSymRegGenerationsSuffix";
             lblSymRegGenerationsSuffix.Size = new Size(65, 15);
@@ -738,7 +738,7 @@ namespace XBIOM
             // nuSymRegGenerationCount
             // 
             nuSymRegGenerationCount.Increment = new decimal(new int[] { 1000, 0, 0, 0 });
-            nuSymRegGenerationCount.Location = new Point(137, 103);
+            nuSymRegGenerationCount.Location = new Point(137, 101);
             nuSymRegGenerationCount.Margin = new Padding(4);
             nuSymRegGenerationCount.Maximum = new decimal(new int[] { 1000000, 0, 0, 0 });
             nuSymRegGenerationCount.Minimum = new decimal(new int[] { 100, 0, 0, 0 });
@@ -750,7 +750,7 @@ namespace XBIOM
             // lblSymRegGenerationCount
             // 
             lblSymRegGenerationCount.AutoSize = true;
-            lblSymRegGenerationCount.Location = new Point(13, 107);
+            lblSymRegGenerationCount.Location = new Point(13, 105);
             lblSymRegGenerationCount.Margin = new Padding(4, 0, 4, 0);
             lblSymRegGenerationCount.Name = "lblSymRegGenerationCount";
             lblSymRegGenerationCount.Size = new Size(88, 15);
@@ -759,7 +759,7 @@ namespace XBIOM
             // 
             // nuSymRegChromosomeLength
             // 
-            nuSymRegChromosomeLength.Location = new Point(312, 65);
+            nuSymRegChromosomeLength.Location = new Point(312, 63);
             nuSymRegChromosomeLength.Margin = new Padding(4);
             nuSymRegChromosomeLength.Minimum = new decimal(new int[] { 6, 0, 0, 0 });
             nuSymRegChromosomeLength.Name = "nuSymRegChromosomeLength";
@@ -769,7 +769,7 @@ namespace XBIOM
             // 
             // lblSymRegChromosomeLength
             // 
-            lblSymRegChromosomeLength.Location = new Point(222, 59);
+            lblSymRegChromosomeLength.Location = new Point(222, 57);
             lblSymRegChromosomeLength.Margin = new Padding(4, 0, 4, 0);
             lblSymRegChromosomeLength.Name = "lblSymRegChromosomeLength";
             lblSymRegChromosomeLength.Size = new Size(83, 32);
@@ -817,7 +817,7 @@ namespace XBIOM
             panelSymRegDescription.Location = new Point(14, 17);
             panelSymRegDescription.Margin = new Padding(4);
             panelSymRegDescription.Name = "panelSymRegDescription";
-            panelSymRegDescription.Size = new Size(392, 62);
+            panelSymRegDescription.Size = new Size(392, 60);
             panelSymRegDescription.TabIndex = 0;
             // 
             // lblSymRegDescription
@@ -827,8 +827,8 @@ namespace XBIOM
             lblSymRegDescription.Location = new Point(0, 0);
             lblSymRegDescription.Margin = new Padding(0);
             lblSymRegDescription.Name = "lblSymRegDescription";
-            lblSymRegDescription.Padding = new Padding(8, 6, 8, 6);
-            lblSymRegDescription.Size = new Size(388, 58);
+            lblSymRegDescription.Padding = new Padding(4);
+            lblSymRegDescription.Size = new Size(388, 56);
             lblSymRegDescription.TabIndex = 0;
             lblSymRegDescription.Text = "Symbolická regrese pomocí genetických algoritmů (GA) hledá matematický předpis funkce, která ideálně prochází zadanými body nebo je alespoň s co nejmenší chybou aproximuje.";
             lblSymRegDescription.TextAlign = ContentAlignment.MiddleLeft;
@@ -861,7 +861,7 @@ namespace XBIOM
             panelTspGaDescription.Location = new Point(14, 17);
             panelTspGaDescription.Margin = new Padding(4);
             panelTspGaDescription.Name = "panelTspGaDescription";
-            panelTspGaDescription.Size = new Size(496, 128);
+            panelTspGaDescription.Size = new Size(496, 132);
             panelTspGaDescription.TabIndex = 0;
             // 
             // lblTspGaDescription
@@ -870,8 +870,8 @@ namespace XBIOM
             lblTspGaDescription.Location = new Point(0, 0);
             lblTspGaDescription.Margin = new Padding(0);
             lblTspGaDescription.Name = "lblTspGaDescription";
-            lblTspGaDescription.Padding = new Padding(8, 6, 8, 6);
-            lblTspGaDescription.Size = new Size(492, 124);
+            lblTspGaDescription.Padding = new Padding(4);
+            lblTspGaDescription.Size = new Size(492, 128);
             lblTspGaDescription.TabIndex = 0;
             lblTspGaDescription.Text = resources.GetString("lblTspGaDescription.Text");
             lblTspGaDescription.TextAlign = ContentAlignment.MiddleLeft;
@@ -977,11 +977,11 @@ namespace XBIOM
             gbTspGaParameters.Controls.Add(lblTspGaGenerationCount);
             gbTspGaParameters.Controls.Add(nuTspGaPopulationSize);
             gbTspGaParameters.Controls.Add(lblTspGaPopulationSize);
-            gbTspGaParameters.Location = new Point(14, 154);
+            gbTspGaParameters.Location = new Point(14, 160);
             gbTspGaParameters.Margin = new Padding(4);
             gbTspGaParameters.Name = "gbTspGaParameters";
             gbTspGaParameters.Padding = new Padding(4);
-            gbTspGaParameters.Size = new Size(496, 182);
+            gbTspGaParameters.Size = new Size(496, 174);
             gbTspGaParameters.TabIndex = 1;
             gbTspGaParameters.TabStop = false;
             gbTspGaParameters.Text = " Parametry programu";
@@ -1167,7 +1167,7 @@ namespace XBIOM
             // 
             panelDiophantineDescription.BorderStyle = BorderStyle.Fixed3D;
             panelDiophantineDescription.Controls.Add(lblDiophantineDescription);
-            panelDiophantineDescription.Location = new Point(14, 30);
+            panelDiophantineDescription.Location = new Point(14, 17);
             panelDiophantineDescription.Margin = new Padding(4);
             panelDiophantineDescription.Name = "panelDiophantineDescription";
             panelDiophantineDescription.Size = new Size(496, 82);
@@ -1180,7 +1180,7 @@ namespace XBIOM
             lblDiophantineDescription.Location = new Point(0, 0);
             lblDiophantineDescription.Margin = new Padding(0);
             lblDiophantineDescription.Name = "lblDiophantineDescription";
-            lblDiophantineDescription.Padding = new Padding(8, 6, 8, 6);
+            lblDiophantineDescription.Padding = new Padding(4);
             lblDiophantineDescription.Size = new Size(492, 78);
             lblDiophantineDescription.TabIndex = 0;
             lblDiophantineDescription.Text = resources.GetString("lblDiophantineDescription.Text");
@@ -1329,7 +1329,7 @@ namespace XBIOM
             gbDiophantineParameters.Controls.Add(lblDiophantineGenerationCount);
             gbDiophantineParameters.Controls.Add(nuDiophantinePopulationSize);
             gbDiophantineParameters.Controls.Add(lblDiophantinePopulationSize);
-            gbDiophantineParameters.Location = new Point(14, 139);
+            gbDiophantineParameters.Location = new Point(14, 120);
             gbDiophantineParameters.Margin = new Padding(4);
             gbDiophantineParameters.Name = "gbDiophantineParameters";
             gbDiophantineParameters.Padding = new Padding(4);
@@ -1348,7 +1348,7 @@ namespace XBIOM
             cbDiophantineEndOnPerfectFitness.Name = "cbDiophantineEndOnPerfectFitness";
             cbDiophantineEndOnPerfectFitness.Size = new Size(188, 19);
             cbDiophantineEndOnPerfectFitness.TabIndex = 12;
-            cbDiophantineEndOnPerfectFitness.Text = "povolit ukočení i při fitness = 1";
+            cbDiophantineEndOnPerfectFitness.Text = "povolit ukončení i při fitness = 1";
             cbDiophantineEndOnPerfectFitness.UseVisualStyleBackColor = true;
             // 
             // cbDiophantineUseElites

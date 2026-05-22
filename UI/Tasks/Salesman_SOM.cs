@@ -68,7 +68,8 @@ namespace XBIOM
                    line.Color = Colors.Red;
                    formsPlotTspSomError.Refresh();
 
-                   pbTspSomTraining.Value = Math.Min(100, ((progress++) * 100) / trainingCycles);
+                   progress++;
+                   pbTspSomTraining.Value = Math.Min(100, (progress * 100) / trainingCycles);
                    
                    if (showVisualization)
                    {
@@ -169,7 +170,8 @@ namespace XBIOM
             salesmanSOMResults.ClosedRoute = true;
 
             ResultSaver.SaveResultToCSV(csvFile, salesmanSOMResults);
-            ShowInfoMessage($"Hotovo.\nVýsledek byl zaznamenán do souboru: {csvFile}");
+            string message = tspSomInterrupted ? "Výpočet byl přerušen." : "Hotovo.";
+            ShowInfoMessage($"{message}\nVýsledek byl zaznamenán do souboru: {csvFile}");
         }
 
         /// <summary>
@@ -227,7 +229,7 @@ namespace XBIOM
                 distance += GetCityDistance(route[i - 1], route[i]);
             }
 
-            // SOMA vytváří kruhovou mapu, proto pro výslednou TSP trasu započítáme i návrat do výchozího města.
+            // SOM vytváří kruhovou mapu, proto pro výslednou TSP trasu započítáme i návrat do výchozího města.
             if (closedRoute && route.Count > 1)
             {
                 distance += GetCityDistance(route[^1], route[0]);
