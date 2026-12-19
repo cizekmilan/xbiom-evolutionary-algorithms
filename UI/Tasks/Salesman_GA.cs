@@ -126,7 +126,9 @@ namespace XBIOM
             Func<bool> shouldInterrupt)
         {
             Population population = TspGaProblem.PreparePopulation(populationSize);
-            Crossover crossover = new(crossoverProbability, false, CrossoverType.DoublePointOrdered);
+            // Duplicity zakazujeme uvnitř jedné trasy pomocí ordered crossoveru, ne napříč celou populací.
+            // Při větší populaci jinak GAF nemusí najít unikátní dítě a běh ukončí výjimkou.
+            Crossover crossover = new(crossoverProbability, true, CrossoverType.DoublePointOrdered);
             SwapMutate mutate = new(mutationProbability);
             Elite elite = new(elitismPercent);
             GeneticAlgorithmParameters gaParameters = new(crossover, mutate, elite);

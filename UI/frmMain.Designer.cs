@@ -302,7 +302,6 @@ namespace XBIOM
             // 
             pbTspSomTraining.Location = new Point(14, 370);
             pbTspSomTraining.Margin = new Padding(4);
-            pbTspSomTraining.Maximum = 100;
             pbTspSomTraining.Name = "pbTspSomTraining";
             pbTspSomTraining.Size = new Size(495, 26);
             pbTspSomTraining.Style = ProgressBarStyle.Continuous;
@@ -1102,12 +1101,12 @@ namespace XBIOM
             // 
             nuTspGaPopulationSize.Location = new Point(144, 34);
             nuTspGaPopulationSize.Margin = new Padding(4);
-            nuTspGaPopulationSize.Maximum = new decimal(new int[] { 800, 0, 0, 0 });
+            nuTspGaPopulationSize.Maximum = new decimal(new int[] { 5000, 0, 0, 0 });
             nuTspGaPopulationSize.Minimum = new decimal(new int[] { 50, 0, 0, 0 });
             nuTspGaPopulationSize.Name = "nuTspGaPopulationSize";
             nuTspGaPopulationSize.Size = new Size(67, 23);
             nuTspGaPopulationSize.TabIndex = 1;
-            nuTspGaPopulationSize.Value = new decimal(new int[] { 250, 0, 0, 0 });
+            nuTspGaPopulationSize.Value = new decimal(new int[] { 500, 0, 0, 0 });
             // 
             // lblTspGaPopulationSize
             // 
