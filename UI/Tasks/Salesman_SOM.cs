@@ -69,7 +69,8 @@ namespace XBIOM
                    formsPlotTspSomError.Refresh();
 
                    progress++;
-                   pbTspSomTraining.Value = Math.Min(100, (progress * 100) / trainingCycles);
+                   int progressPercent = (progress * 100) / trainingCycles;
+                   pbTspSomTraining.Value = Math.Min(pbTspSomTraining.Maximum, progressPercent);
                    
                    if (showVisualization)
                    {

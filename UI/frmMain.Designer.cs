@@ -302,7 +302,7 @@ namespace XBIOM
             // 
             pbTspSomTraining.Location = new Point(14, 370);
             pbTspSomTraining.Margin = new Padding(4);
-            pbTspSomTraining.Maximum = 99;
+            pbTspSomTraining.Maximum = 100;
             pbTspSomTraining.Name = "pbTspSomTraining";
             pbTspSomTraining.Size = new Size(495, 26);
             pbTspSomTraining.Style = ProgressBarStyle.Continuous;
