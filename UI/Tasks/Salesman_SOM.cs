@@ -430,13 +430,6 @@ namespace XBIOM
             btnTspSomStop.Enabled = false;
         }
 
-        private void tabControlMain_Selecting(object sender, TabControlCancelEventArgs e)
-        {
-            if (!taskRunning)
-                return;
-            e.Cancel = true;
-        }
-
         private void chkTspSomShowVisualization_Click(object sender, EventArgs e)
         {
             showVisualization = chkTspSomShowVisualization.Checked;

@@ -27,6 +27,7 @@ namespace XBIOM
         Func<double, double> symRegDemoFunction2 = new(x => (6 * System.Math.Sin(x * 0.4) + 0.5) * 0.75);
         Func<double, double> symRegDemoFunction1 = new(x => -(x - 2) * (x - 2) / 8.0 + 9);
         bool taskRunning = false;
+        TabPage? runningTaskTabPage = null;
 
         public frmMain()
         {
@@ -314,13 +315,14 @@ namespace XBIOM
 
         private void DisableOtherTabPages(TabPage currentTabPage)
         {
+            taskRunning = true;
+            runningTaskTabPage = currentTabPage;
+
             foreach (TabPage t in tabControlMain.TabPages)
             {
                 if (t != currentTabPage)
                     t.Enabled = false;
             }
-
-            taskRunning = true;
         }
 
         private void EnableAllTabPages()
@@ -329,6 +331,7 @@ namespace XBIOM
                 t.Enabled = true;
 
             taskRunning = false;
+            runningTaskTabPage = null;
         }
 
         private string FormatTime(TimeSpan elapsed)
@@ -351,7 +354,20 @@ namespace XBIOM
 
         private void frmMain_FormClosing(object sender, FormClosingEventArgs e)
         {
-            if (taskRunning) e.Cancel = true;
+            if (!taskRunning)
+                return;
+
+            e.Cancel = true;
+            ShowWarningMessage("Nejprve přerušte nebo dokončete běžící úlohu.");
+        }
+
+        private void tabControlMain_Selecting(object sender, TabControlCancelEventArgs e)
+        {
+            if (!taskRunning || e.TabPage == runningTaskTabPage)
+                return;
+
+            e.Cancel = true;
+            System.Media.SystemSounds.Hand.Play();
         }
 
     }
