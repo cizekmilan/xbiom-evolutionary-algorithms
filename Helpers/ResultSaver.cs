@@ -1,5 +1,4 @@
 ﻿using CsvHelper;
-using CsvHelper.Configuration;
 using System.Globalization;
 
 namespace XBIOM
@@ -9,143 +8,122 @@ namespace XBIOM
     /// </summary>
     public class ResultSaver
     {
-        private const string CsvDelimiter = ";";
+        private const char CsvDelimiter = ';';
 
         /// <summary>
         /// Určuje pořadí sloupců pro CSV výstup diofantické rovnice.
         /// </summary>
-        private sealed class DiophantineResultsMap : ClassMap<DiophantineResults>
+        private static readonly string[] DiophantineHeaders =
         {
-            public DiophantineResultsMap()
-            {
-                Map(result => result.A).Index(0);
-                Map(result => result.B).Index(1);
-                Map(result => result.C).Index(2);
-                Map(result => result.D).Index(3);
-                Map(result => result.Result).Index(4);
-                Map(result => result.FitnessValue).Index(5);
-                Map(result => result.ChromosomeLength).Index(6);
-                Map(result => result.PopulationSize).Index(7);
-                Map(result => result.GenerationsTotal).Index(8);
-                Map(result => result.MutationProbability).Index(9);
-                Map(result => result.CrossoverProbability).Index(10);
-                Map(result => result.ElitismPercent).Index(11);
-                Map(result => result.CalculationTime).Index(12);
-                Map(result => result.CalculationSeconds).Index(13);
-                Map(result => result.RunStatus).Index(14);
-            }
-        }
+            "A",
+            "B",
+            "C",
+            "D",
+            "Result",
+            "FitnessValue",
+            "ChromosomeLength",
+            "PopulationSize",
+            "GenerationsTotal",
+            "MutationProbability",
+            "CrossoverProbability",
+            "ElitismPercent",
+            "CalculationTime",
+            "CalculationSeconds",
+            "RunStatus"
+        };
 
         /// <summary>
         /// Určuje pořadí sloupců pro CSV výstup TSP řešeného genetickým algoritmem.
         /// </summary>
-        private sealed class SalesmanGAResultsMap : ClassMap<SalesmanGAResults>
+        private static readonly string[] SalesmanGAHeaders =
         {
-            public SalesmanGAResultsMap()
-            {
-                Map(result => result.RouteDistance).Index(0);
-                Map(result => result.FitnessValue).Index(1);
-                Map(result => result.DistanceMetric).Index(2);
-                Map(result => result.ClosedRoute).Index(3);
-                Map(result => result.ChromosomeLength).Index(4);
-                Map(result => result.PopulationSize).Index(5);
-                Map(result => result.GenerationsTotal).Index(6);
-                Map(result => result.MutationProbability).Index(7);
-                Map(result => result.CrossoverProbability).Index(8);
-                Map(result => result.ElitismPercent).Index(9);
-                Map(result => result.CalculationTime).Index(10);
-                Map(result => result.CalculationSeconds).Index(11);
-                Map(result => result.RunStatus).Index(12);
-            }
-        }
+            "RouteDistance",
+            "FitnessValue",
+            "DistanceMetric",
+            "ClosedRoute",
+            "ChromosomeLength",
+            "PopulationSize",
+            "GenerationsTotal",
+            "MutationProbability",
+            "CrossoverProbability",
+            "ElitismPercent",
+            "CalculationTime",
+            "CalculationSeconds",
+            "RunStatus"
+        };
 
         /// <summary>
         /// Určuje pořadí sloupců pro CSV výstup symbolické regrese.
         /// </summary>
-        private sealed class SymbolicRegressionResultsMap : ClassMap<SymbolicRegressionResults>
+        private static readonly string[] SymbolicRegressionHeaders =
         {
-            public SymbolicRegressionResultsMap()
-            {
-                Map(result => result.Solution).Index(0);
-                Map(result => result.FitnessValue).Name("ErrorSumAbs").Index(1);
-                Map(result => result.MeanAbsoluteError).Index(2);
-                Map(result => result.ComplexityScore).Index(3);
-                Map(result => result.ChromosomeLength).Index(4);
-                Map(result => result.PopulationSize).Index(5);
-                Map(result => result.GenerationsTotal).Index(6);
-                Map(result => result.MutationProbability).Index(7);
-                Map(result => result.CrossoverProbability).Index(8);
-                Map(result => result.ElitismPercent).Index(9);
-                Map(result => result.ElitesCount).Index(10);
-                Map(result => result.CalculationTime).Index(11);
-                Map(result => result.CalculationSeconds).Index(12);
-                Map(result => result.RunStatus).Index(13);
-            }
-        }
+            "Solution",
+            "ErrorSumAbs",
+            "MeanAbsoluteError",
+            "ComplexityScore",
+            "ChromosomeLength",
+            "PopulationSize",
+            "GenerationsTotal",
+            "MutationProbability",
+            "CrossoverProbability",
+            "ElitismPercent",
+            "ElitesCount",
+            "CalculationTime",
+            "CalculationSeconds",
+            "RunStatus"
+        };
 
         /// <summary>
         /// Určuje pořadí sloupců pro CSV výstup TSP řešeného SOM.
         /// </summary>
-        private sealed class SalesmanSOMResultsMap : ClassMap<SalesmanSOMResults>
+        private static readonly string[] SalesmanSOMHeaders =
         {
-            public SalesmanSOMResultsMap()
-            {
-                Map(result => result.RouteDistance).Index(0);
-                Map(result => result.AverageError).Index(1);
-                Map(result => result.DistanceMetric).Index(2);
-                Map(result => result.ClosedRoute).Index(3);
-                Map(result => result.CitiesCount).Index(4);
-                Map(result => result.NeuronCount).Index(5);
-                Map(result => result.TrainingCycles).Index(6);
-                Map(result => result.InitialLearningRate).Index(7);
-                Map(result => result.FinalLearningRate).Index(8);
-                Map(result => result.CalculationTime).Index(9);
-                Map(result => result.CalculationSeconds).Index(10);
-                Map(result => result.RunStatus).Index(11);
-            }
-        }
+            "RouteDistance",
+            "AverageError",
+            "DistanceMetric",
+            "ClosedRoute",
+            "CitiesCount",
+            "NeuronCount",
+            "TrainingCycles",
+            "InitialLearningRate",
+            "FinalLearningRate",
+            "CalculationTime",
+            "CalculationSeconds",
+            "RunStatus"
+        };
 
         /// <summary>
         /// Zapíše jeden řádek výsledků do CSV a v případě potřeby vytvoří hlavičku souboru.
         /// </summary>
-        private static void SaveResults<TResults, TMap>(string fileName, TResults results)
+        private static void SaveResults<TResults>(string fileName, TResults results, string[] headers, Func<TResults, string[]> createRow)
             where TResults : Results
-            where TMap : ClassMap<TResults>, new()
         {
-            var config = new CsvConfiguration(CultureInfo.InvariantCulture)
-            {
-                Delimiter = CsvDelimiter
-            };
+            CsvWriterOptions options = CreateCsvWriterOptions();
 
-            bool fileExists = PrepareCsvFile<TResults, TMap>(fileName, config);
+            bool fileExists = PrepareCsvFile(fileName, headers, options);
 
             using (var writer = new StreamWriter(fileName, append: true))
-            using (var csv = new CsvWriter(writer, config))
+            using (var csv = CsvWriter.Create(writer, options, leaveOpen: false))
             {
-                csv.Context.RegisterClassMap<TMap>();
-
                 if (!fileExists)
                 {
-                    csv.WriteHeader<TResults>();
-                    csv.NextRecord();
+                    WriteFields(csv, headers);
                 }
 
-                csv.WriteRecord(results);
-                csv.NextRecord();
+                WriteFields(csv, createRow(results));
             }
         }
 
         /// <summary>
         /// Zkontroluje existující CSV hlavičku a při změně struktury odloží starý soubor do zálohy.
         /// </summary>
-        private static bool PrepareCsvFile<TResults, TMap>(string fileName, CsvConfiguration config)
-            where TMap : ClassMap<TResults>, new()
+        private static bool PrepareCsvFile(string fileName, string[] headers, CsvWriterOptions options)
         {
             if (!File.Exists(fileName) || new FileInfo(fileName).Length == 0)
                 return false;
 
             string? currentHeader = File.ReadLines(fileName).FirstOrDefault();
-            string expectedHeader = CreateCsvHeader<TResults, TMap>(config);
+            string expectedHeader = CreateCsvHeader(headers, options);
             if (currentHeader == expectedHeader)
                 return true;
 
@@ -155,17 +133,166 @@ namespace XBIOM
         }
 
         /// <summary>
-        /// Vytvoří očekávanou CSV hlavičku podle mapování pro daný typ výsledků.
+        /// Vytvoří nastavení CSV writeru používané napříč všemi exporty.
         /// </summary>
-        private static string CreateCsvHeader<TResults, TMap>(CsvConfiguration config)
-            where TMap : ClassMap<TResults>, new()
+        private static CsvWriterOptions CreateCsvWriterOptions()
+        {
+            return CsvWriterOptions.Default with
+            {
+                Separator = CsvDelimiter,
+                FormatProvider = CultureInfo.InvariantCulture
+            };
+        }
+
+        /// <summary>
+        /// Vytvoří očekávanou CSV hlavičku pro daný typ výsledků.
+        /// </summary>
+        private static string CreateCsvHeader(string[] headers, CsvWriterOptions options)
         {
             using var writer = new StringWriter(CultureInfo.InvariantCulture);
-            using var csv = new CsvWriter(writer, config);
-            csv.Context.RegisterClassMap<TMap>();
-            csv.WriteHeader<TResults>();
+            using var csv = CsvWriter.Create(writer, options, leaveOpen: true);
+            WriteFields(csv, headers);
             csv.Flush();
             return writer.ToString().TrimEnd('\r', '\n');
+        }
+
+        /// <summary>
+        /// Zapíše jeden CSV řádek z již připravených textových hodnot.
+        /// </summary>
+        private static void WriteFields(CsvWriter csv, IEnumerable<string> values)
+        {
+            foreach (string value in values)
+            {
+                csv.WriteField(value);
+            }
+
+            csv.EndRecord();
+        }
+
+        /// <summary>
+        /// Převede hodnotu na text uložený do CSV se stabilní invariantní kulturou.
+        /// </summary>
+        private static string FormatValue(string? value)
+        {
+            return value ?? "";
+        }
+
+        /// <summary>
+        /// Převede hodnotu na text uložený do CSV se stabilní invariantní kulturou.
+        /// </summary>
+        private static string FormatValue(bool value)
+        {
+            return value.ToString(CultureInfo.InvariantCulture);
+        }
+
+        /// <summary>
+        /// Převede hodnotu na text uložený do CSV se stabilní invariantní kulturou.
+        /// </summary>
+        private static string FormatValue(int value)
+        {
+            return value.ToString(CultureInfo.InvariantCulture);
+        }
+
+        /// <summary>
+        /// Převede hodnotu na text uložený do CSV se stabilní invariantní kulturou.
+        /// </summary>
+        private static string FormatValue(double value)
+        {
+            return value.ToString(CultureInfo.InvariantCulture);
+        }
+
+        /// <summary>
+        /// Sestaví CSV řádek výsledku diofantické rovnice.
+        /// </summary>
+        private static string[] CreateRow(DiophantineResults result)
+        {
+            return new[]
+            {
+                FormatValue(result.A),
+                FormatValue(result.B),
+                FormatValue(result.C),
+                FormatValue(result.D),
+                FormatValue(result.Result),
+                FormatValue(result.FitnessValue),
+                FormatValue(result.ChromosomeLength),
+                FormatValue(result.PopulationSize),
+                FormatValue(result.GenerationsTotal),
+                FormatValue(result.MutationProbability),
+                FormatValue(result.CrossoverProbability),
+                FormatValue(result.ElitismPercent),
+                FormatValue(result.CalculationTime),
+                FormatValue(result.CalculationSeconds),
+                FormatValue(result.RunStatus)
+            };
+        }
+
+        /// <summary>
+        /// Sestaví CSV řádek výsledku TSP řešeného genetickým algoritmem.
+        /// </summary>
+        private static string[] CreateRow(SalesmanGAResults result)
+        {
+            return new[]
+            {
+                FormatValue(result.RouteDistance),
+                FormatValue(result.FitnessValue),
+                FormatValue(result.DistanceMetric),
+                FormatValue(result.ClosedRoute),
+                FormatValue(result.ChromosomeLength),
+                FormatValue(result.PopulationSize),
+                FormatValue(result.GenerationsTotal),
+                FormatValue(result.MutationProbability),
+                FormatValue(result.CrossoverProbability),
+                FormatValue(result.ElitismPercent),
+                FormatValue(result.CalculationTime),
+                FormatValue(result.CalculationSeconds),
+                FormatValue(result.RunStatus)
+            };
+        }
+
+        /// <summary>
+        /// Sestaví CSV řádek výsledku symbolické regrese.
+        /// </summary>
+        private static string[] CreateRow(SymbolicRegressionResults result)
+        {
+            return new[]
+            {
+                FormatValue(result.Solution),
+                FormatValue(result.FitnessValue),
+                FormatValue(result.MeanAbsoluteError),
+                FormatValue(result.ComplexityScore),
+                FormatValue(result.ChromosomeLength),
+                FormatValue(result.PopulationSize),
+                FormatValue(result.GenerationsTotal),
+                FormatValue(result.MutationProbability),
+                FormatValue(result.CrossoverProbability),
+                FormatValue(result.ElitismPercent),
+                FormatValue(result.ElitesCount),
+                FormatValue(result.CalculationTime),
+                FormatValue(result.CalculationSeconds),
+                FormatValue(result.RunStatus)
+            };
+        }
+
+        /// <summary>
+        /// Sestaví CSV řádek výsledku TSP řešeného SOM.
+        /// </summary>
+        private static string[] CreateRow(SalesmanSOMResults result)
+        {
+            return new[]
+            {
+                FormatValue(result.RouteDistance),
+                FormatValue(result.AverageError),
+                FormatValue(result.DistanceMetric),
+                FormatValue(result.ClosedRoute),
+                FormatValue(result.CitiesCount),
+                FormatValue(result.NeuronCount),
+                FormatValue(result.TrainingCycles),
+                FormatValue(result.InitialLearningRate),
+                FormatValue(result.FinalLearningRate),
+                FormatValue(result.CalculationTime),
+                FormatValue(result.CalculationSeconds),
+                FormatValue(result.RunStatus)
+            };
         }
 
         /// <summary>
@@ -194,7 +321,7 @@ namespace XBIOM
         /// </summary>
         public static void SaveResultToCSV(string fileName, DiophantineResults results)
         {
-            SaveResults<DiophantineResults, DiophantineResultsMap>(fileName, results);
+            SaveResults(fileName, results, DiophantineHeaders, CreateRow);
         }
 
         /// <summary>
@@ -202,7 +329,7 @@ namespace XBIOM
         /// </summary>
         public static void SaveResultToCSV(string fileName, SalesmanGAResults results)
         {
-            SaveResults<SalesmanGAResults, SalesmanGAResultsMap>(fileName, results);
+            SaveResults(fileName, results, SalesmanGAHeaders, CreateRow);
         }
 
         /// <summary>
@@ -210,7 +337,7 @@ namespace XBIOM
         /// </summary>
         public static void SaveResultToCSV(string fileName, SymbolicRegressionResults results)
         {
-            SaveResults<SymbolicRegressionResults, SymbolicRegressionResultsMap>(fileName, results);
+            SaveResults(fileName, results, SymbolicRegressionHeaders, CreateRow);
         }
 
         /// <summary>
@@ -218,7 +345,7 @@ namespace XBIOM
         /// </summary>
         public static void SaveResultToCSV(string fileName, SalesmanSOMResults results)
         {
-            SaveResults<SalesmanSOMResults, SalesmanSOMResultsMap>(fileName, results);
+            SaveResults(fileName, results, SalesmanSOMHeaders, CreateRow);
         }
     }
 
